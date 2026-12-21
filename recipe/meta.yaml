@@ -3,7 +3,7 @@
 
 package:
   name: r-rnpn
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 5ef7905f4db6c2c03893058c005bddcc413135959b7cf3778ae16c94839a1f59
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
